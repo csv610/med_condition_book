@@ -1,0 +1,979 @@
+XYZ
+A1C
+Abdominal Pain
+Ectopic Pregnancy
+Blood
+Abortion
+Medicines
+Over-the-Counter Medicines
+Child Abuse
+Elder Abuse
+Intimate Partner Violence
+Safety
+Falls
+First Aid
+Wounds and Injuries
+Esophagus Disorders
+Heel Injuries and Disorders
+Dwarfism
+GERD
+Heartburn
+Knee Injuries and Disorders
+Rosacea
+Acoustic Neuroma
+HIV
+Growth Disorders
+Pituitary Disorders
+Sun Exposure
+Acupuncture
+Acute Bronchitis
+Acute Flaccid Myelitis
+Acute Lymphocytic Leukemia
+Acute Myeloid Leukemia
+Pancreatitis
+Respiratory Failure
+Adenoids
+Benign Tumors
+Endometriosis
+Viral Infections
+Adhesions
+Teen Development
+Drugs and Young People
+Teen Health
+Teenage Pregnancy
+Adrenal Gland Cancer
+Adrenal Gland Disorders
+Leukodystrophies
+Vaccines
+Advance Directives
+Health Insurance
+After Surgery
+Macular Degeneration
+Veterans and Military Health
+Taste and Smell Disorders
+Older Adult Health
+Skin Aging
+Phobias
+HIV and Infections
+HIV and Pregnancy
+HIV in Women
+HIV Medicines
+Living with HIV
+Air Pollution
+Motion Sickness
+Liver Diseases
+Alcohol
+Alcohol Use Disorder (AUD)
+Pregnancy and Substance Use
+Underage Drinking
+Alcohol Use Disorder (AUD) Treatment
+Steatotic Liver Disease
+Allergy
+Hay Fever
+Food Allergy
+Latex Allergy
+Hair Loss
+Alpha-1 Antitrypsin Deficiency
+Vitamin E
+Complementary and Integrative Medicine
+Cancer Alternative Therapies
+Alzheimer's Caregivers
+Alzheimer's Disease
+Amblyopia
+Menstruation
+Amino Acid Metabolism Disorders
+Memory
+Prenatal Testing
+Club Drugs
+Prescription Drug Misuse
+Artificial Limbs
+Limb Loss
+Amyloidosis
+Anabolic Steroids
+Anal Cancer
+Anal Disorders
+Pain Relievers
+Tick Bites
+Anatomy
+Anemia
+Neural Tube Defects
+Anesthesia
+Aneurysms
+Vasculitis
+Angina
+Angioplasty
+Animal Bites
+Animal Diseases and Your Health
+Pet Health
+Ankle Injuries and Disorders
+Ankylosing Spondylitis
+Health Checkup
+Eating Disorders
+Anthrax
+Blood Thinners
+Antibiotic Resistance
+Antibiotics
+Antidepressants
+Blood Pressure Medicines
+Antioxidants
+Personality Disorders
+Anxiety
+Heart Valve Diseases
+Aphasia
+Canker Sores
+Aplastic Anemia
+Appendicitis
+Meningitis
+Arm Injuries and Disorders
+Chiari Malformation
+Arrhythmia
+Arsenic
+Assisted Reproductive Technology
+Atherosclerosis
+Peripheral Arterial Disease
+Arteriovenous Malformations
+Joint Disorders
+Hip Replacement
+Knee Replacement
+Nutritional Support
+Infertility
+Cataract
+Refractive Errors
+Asbestos
+Vitamin C
+Osteonecrosis
+Critical Care
+Assisted Living
+Assistive Devices
+Asthma in Children
+Cerebellar Disorders
+Degenerative Nerve Diseases
+Friedreich Ataxia
+Movement Disorders
+Ataxia Telangiectasia
+Collapsed Lung
+Athlete's Foot
+Eczema
+Autoimmune Diseases
+Hypothyroidism
+Sudden Cardiac Arrest
+Motor Vehicle Safety
+Autonomic Nervous System Disorders
+Bird Flu
+B Vitamins
+Postpartum Depression
+Infant and Newborn Care
+Baby Health Checkup
+Back Injuries
+Sepsis
+Bacterial Infections
+Vaginitis
+Bad Breath
+Balance Problems
+Penis Disorders
+Weight Loss Surgery
+Barotrauma
+Hyperthyroidism
+Bed Bugs
+Pressure Sores
+Insect Bites and Stings
+Behcet's Syndrome
+Gas
+Bell's Palsy
+Benefits of Exercise
+Enlarged Prostate (BPH)
+Bereavement
+Brain Aneurysm
+Bipolar Disorder
+Sports Safety
+Bile Duct Cancer
+Bile Duct Diseases
+Gallbladder Diseases
+Biodefense and Bioterrorism
+Medical Ethics
+Biopsy
+Birth Control
+Childbirth Problems
+Birth Weight
+Birthmarks
+Spider Bites
+Bladder Cancer
+Urinary Incontinence
+Bladder Diseases
+Urinary Tract Infections
+Interstitial Cystitis
+Bleeding
+Bleeding Disorders
+Gastrointestinal Bleeding
+Eyelid Disorders
+Vision Impairment and Blindness
+Blisters
+Blood Count Tests
+Blood Clots
+Pulmonary Embolism
+Hemophilia
+Blood Disorders
+Blood Transfusion and Donation
+Blood Glucose
+Platelet Disorders
+High Blood Pressure
+Low Blood Pressure
+Vital Signs
+Laboratory Tests
+Infection Control
+Occupational Health for Health Care Providers
+Body Weight
+Weight Control
+Piercing and Tattoos
+Plastic and Cosmetic Surgery
+Body Lice
+Germs and Hygiene
+Sweat
+Bone Cancer
+Bone Density
+Bone Diseases
+Bone Grafts
+Bone Infections
+Bone Marrow Diseases
+Bone Marrow Transplantation
+Herbal Medicine
+Botox
+Botulism
+Creutzfeldt-Jakob Disease
+Bowel Incontinence
+Bowel Movement
+Intestinal Obstruction
+Orthodontia
+Brachial Plexus Injuries
+Radiation Therapy
+Stroke
+Brain Tumors
+Concussion
+Brain Diseases
+Genetic Brain Disorders
+Hemorrhagic Stroke
+Brain Malformations
+Dengue
+Breast Cancer
+Male Breast Cancer
+Breast Diseases
+Breast Reconstruction
+Breastfeeding
+Breathing Problems
+Fractures
+Bronchial Disorders
+Respiratory Syncytial Virus Infections
+Chronic Bronchitis
+Lung Cancer
+Pneumonia
+Bruises
+Tooth Disorders
+Plague
+Pemphigus
+Bullying and Cyberbullying
+Toe Injuries and Disorders
+Burns
+Coronary Artery Bypass Surgery
+Cesarean Delivery
+C. diff Infections
+Caffeine
+Calcium
+Corns and Calluses
+Campylobacter Infections
+Tumors and Pregnancy
+Cancer Chemotherapy
+Cancer Immunotherapy
+Cancer in Children
+Cancer--Living with Cancer
+Yeast Infections
+Mobility Aids
+Marijuana
+Carbohydrate Metabolism Disorders
+Carbohydrates
+Carbon Monoxide Poisoning
+Carcinoid Tumors
+Heart Diseases
+Cardiac Rehabilitation
+Heart Surgery
+Heart Health Tests
+Cardiomyopathy
+CPR
+Vascular Diseases
+Health Occupations
+Caregiver Health
+Caregivers
+Carotid Artery Disease
+Ischemic Stroke
+Cartilage Disorders
+CT Scans
+Cat Scratch Disease
+Complex Regional Pain Syndrome
+Tooth Decay
+Electromagnetic Fields
+Cellulitis
+Cerebral Palsy
+Cervical Cancer
+Cervical Cancer Screening
+Cervix Disorders
+Neck Injuries and Disorders
+Myalgic Encephalomyelitis/Chronic Fatigue Syndrome
+Chagas Disease
+Menopause
+Charcot-Marie-Tooth Disease
+Muscle Cramps
+Chemical Emergencies
+Chest Injuries and Disorders
+Chest Pain
+Pulmonary Rehabilitation
+Smokeless Tobacco
+Chickenpox
+Chikungunya
+Frostbite
+Child Behavior Disorders
+Child Dental Health
+Child Development
+Child Mental Health
+Child Sexual Abuse
+Child Nutrition
+Child Safety
+Childbirth
+Childhood Brain Tumors
+Childhood Leukemia
+Obesity in Children
+Childhood Vaccines
+Diabetes in Children and Teens
+Medicines and Children
+Children's Health
+Chiropractic
+Chlamydia Infections
+Choking
+Gallstones
+Cholera
+Cholesterol
+Cholesterol Levels: What You Need to Know
+Cholesterol Medicines
+Gout
+Choosing a Doctor or Health Care Service
+Minerals
+Chronic Myeloid Leukemia
+Immune System and Disorders
+Coping with Chronic Illness
+Chronic Kidney Disease
+Chronic Lymphocytic Leukemia
+COPD
+Chronic Pain
+Eosinophilic Disorders
+Scars
+Circumcision
+Gonorrhea
+Leg Injuries and Disorders
+Shoulder Injuries and Disorders
+Household Products
+Cleaning, Disinfecting, and Sanitizing
+Cleft Lip and Palate
+Spina Bifida
+Climate Change
+Clinical Trials
+Cloning
+Cytomegalovirus Infections
+Interstitial Lung Diseases
+Cocaine
+Valley Fever
+Tailbone Disorders
+Cochlear Implants
+Hypothermia
+Winter Weather Emergencies
+Cold and Cough Medicines
+Cold Sores
+Common Infant and Newborn Problems
+Ulcerative Colitis
+College Health
+Colonic Diseases
+Colonic Polyps
+Colonoscopy
+Color Blindness
+Ostomy
+Coma
+Infectious Diseases
+Talking With Your Doctor
+Speech and Communication Disorders
+Spine Injuries and Disorders
+Compulsive Gambling
+Genital Warts
+Personal Health Records
+Hernia
+Congenital Heart Defects
+Pink Eye
+Connective Tissue Disorders
+Constipation
+Rashes
+Eyewear
+Thalassemia
+Coping with Disasters
+Wilson Disease
+Pulmonary Hypertension
+Stem Cells
+Corneal Disorders
+Steroids
+Cosmetics
+Cough
+COVID-19 (Coronavirus Disease 2019)
+COVID-19 Testing
+COVID-19 Vaccines
+Pubic Lice
+Sexually Transmitted Infections
+Head Injuries
+Craniofacial Abnormalities
+Facial Injuries and Disorders
+Sudden Infant Death Syndrome
+Crohn's Disease
+Eye Movement Disorders
+Croup
+Fungal Infections
+Cryptosporidiosis
+Elbow Injuries and Disorders
+Cushing's Syndrome
+Skin Conditions
+Lupus
+Self-Harm
+Mood Disorders
+Cystic Fibrosis
+Kidney Cysts
+Pelvic Floor Disorders
+Dandruff, Cradle Cap, and Other Scalp Conditions
+DASH Eating Plan
+Home Care Services
+Hearing Disorders and Deafness
+Hearing Problems in Children
+End of Life Issues
+Deep Vein Thrombosis
+Pacemakers and Implantable Defibrillators
+Osteoarthritis
+Dehydration
+Delirium
+Dementia
+Lewy Body Dementia
+Dental Health
+Dentures
+Teen Depression
+Myositis
+Developmental Disabilities
+Diabetes and Pregnancy
+Diabetes Complications
+Diabetes Insipidus
+Diabetes Medicines
+How to Prevent Diabetes
+Diabetes Type 1
+Diabetes Type 2
+Diabetic Diet
+Diabetic Eye Problems
+Diabetic Foot
+Diabetic Heart Disease
+Diabetic Kidney Problems
+Diabetic Nerve Problems
+Diagnostic Imaging
+Dialysis
+Diarrhea
+Dietary Fats
+Dietary Fiber
+Dietary Proteins
+Sodium
+Dietary Supplements
+Diets
+Digestive Diseases
+Diphtheria
+Disabilities
+Disaster Preparation and Recovery
+Dislocated Shoulder
+Dislocations
+Diverticulosis and Diverticulitis
+Dizziness and Vertigo
+Organ Donation
+Down Syndrome
+Drinking Water
+Impaired Driving
+Edema
+Drowning
+Drug Use and Addiction
+Drug Reactions
+Medication Errors
+Drug Safety
+Tears
+Dry Mouth
+Dual Diagnosis
+Muscular Dystrophy
+Peptic Ulcer
+Finger Injuries and Disorders
+Learning Disabilities
+Vaginal Bleeding
+Period Pain
+Sexual Problems in Women
+Indigestion
+Swallowing Disorders
+Dystonia
+Urine and Urination
+E-Cigarettes
+E. coli Infections
+Ear Disorders
+Ear Infections
+Earthquakes
+Ebola
+Infectious Mononucleosis
+High Blood Pressure in Pregnancy
+Ehlers-Danlos Syndrome
+Electrical Injuries
+Fluid and Electrolyte Balance
+Emergency Medical Services
+Mental Health
+Older Adult Mental Health
+Emphysema
+Occupational Health
+Encephalitis
+Hospice Care
+Kidney Failure
+Endocarditis
+Endocrine Diseases
+Uterine Cancer
+Endoscopy
+Environmental Health
+Secondhand Smoke
+Eosinophilic Esophagitis
+Medical Device Safety
+Erectile Dysfunction
+Ergonomics
+Hormone Therapy for Menopause
+Fifth Disease
+Lyme Disease
+Rh Incompatibility
+Esophageal Cancer
+Tremor
+Evaluating Health Information
+Exercise and Physical Fitness
+Exercise for Children
+Exercise for Older Adults
+How Much Exercise Do I Need?
+Eye Care
+Eye Diseases
+Eye Infections
+Eye Injuries
+Fainting
+Ovarian Cancer
+Triglycerides
+Family History
+Family Issues
+Fetal Alcohol Spectrum Disorders
+Fatigue
+Female Infertility
+Tubal Ligation
+Iron
+Preconception Care
+Fetal Health and Development
+Fever
+Uterine Fibroids
+Financial Assistance
+Nail Diseases
+Fire Safety
+Fistulas
+Sports Fitness
+Retinal Disorders
+Floods
+Flu
+Flu Shot
+Folic Acid
+Hair Problems
+Nutrition
+Food Labeling
+Foodborne Illness
+Food Safety
+Foot Health
+Foot Injuries and Disorders
+Foreign Bodies
+Fragile X Syndrome
+Pesticides
+G6PD Deficiency
+Walking Problems
+Gallbladder Cancer
+Wrist Injuries and Disorders
+Gangrene
+Stomach Cancer
+Stomach Disorders
+Gastroenteritis
+Reflux in Children
+Reflux in Infants
+Intestinal Cancer
+Gaucher Disease
+Genes and Gene Therapy
+Genetic Counseling
+Genetic Disorders
+Genetic Testing
+Genital Herpes
+Tongue Disorders
+Rubella
+Giant Cell Arteritis
+Giardia Infections
+Glaucoma
+Global Health
+Gluten Sensitivity
+Thyroid Diseases
+Granulomatosis with Polyangiitis
+Guide to Good Posture
+Guillain-Barre Syndrome
+Oil Spills
+Gum Disease
+Helicobacter pylori Infections
+H1N1 Flu (Swine Flu)
+Haemophilus Infections
+Mental Disorders
+Hand Injuries and Disorders
+Mycobacterial Infections
+Hantavirus Infections
+HDL: The "Good" Cholesterol
+Head and Neck Cancer
+Head Lice
+Health Disparities
+Health Facilities
+Health Fraud
+Health Literacy
+Managed Care
+Health Problems in Pregnancy
+Health Risks of an Inactive Lifestyle
+Health Screening
+Health Statistics
+Healthy Aging
+Healthy Living
+Healthy Sleep
+Hearing Aids
+Heart Attack
+Heart Disease in Women
+How to Prevent Heart Disease
+Heart Transplantation
+Heat Illness
+Urinalysis
+Paralysis
+Hemochromatosis
+Sickle Cell Disease
+Hemorrhagic Fevers
+Hemorrhoids
+Liver Transplantation
+Hepatitis
+Hepatitis A
+Hepatitis B
+Hepatitis C
+Liver Cancer
+Herniated Disk
+Heroin
+Herpes Simplex
+Shingles
+Hiatal Hernia
+Hiccups
+Hidradenitis Suppurativa
+Hyperglycemia
+How to Prevent High Blood Pressure
+High Cholesterol in Children and Teens
+Hip Injuries and Disorders
+Histoplasmosis
+HIV: PrEP and PEP
+Hives
+Obsessive-Compulsive Disorder
+Hodgkin Lymphoma
+Homelessness and Health
+Hormones
+How to Improve Mental Health
+How to Lower Cholesterol
+How to Lower Cholesterol with Diet
+HPV
+Inhalants
+Huntington's Disease
+Hurricanes
+Hydrocephalus
+Rabies
+Oxygen Therapy
+Potassium
+Kidney Cancer
+Parathyroid Disorders
+Skin Pigmentation Disorders
+Hypoglycemia
+Throat Cancer
+Hysterectomy
+Irritable Bowel Syndrome
+Jaundice
+Indoor Air Pollution
+Infant and Newborn Development
+Infant and Newborn Nutrition
+Polio and Post-Polio Syndrome
+Infections and Pregnancy
+Infectious Arthritis
+Male Infertility
+Patient Rights
+Inhalation Injuries
+Insomnia
+Metabolic Syndrome
+Prediabetes
+Medicaid
+Medicare
+Small Intestine Disorders
+Melanoma
+Pancreatic Cancer
+Islet Cell Transplantation
+Itching
+Jaw Injuries and Disorders
+Traveler's Health
+Tinea Infections
+Juvenile Arthritis
+Kaposi Sarcoma
+Kawasaki Disease
+Kidney Tests
+Kidney Diseases
+Kidney Transplantation
+Klinefelter Syndrome
+Lactose Intolerance
+Speech and Language Problems in Children
+Throat Disorders
+Voice Disorders
+Laser Eye Surgery
+LDL: The "Bad" Cholesterol
+Lead Poisoning
+Legionnaires' Disease
+Leishmaniasis
+Sprains and Strains
+Lipid Metabolism Disorders
+Listeria Infections
+Tetanus
+Post-COVID Conditions (Long COVID)
+Nursing Homes
+Mastectomy
+Lung Diseases
+Lung Transplantation
+Lymphatic Diseases
+Lymphedema
+Lymphoma
+MRI Scans
+Malabsorption Syndromes
+Malaria
+Testicular Disorders
+Vasectomy
+Malnutrition
+Mammography
+Radiation Emergencies
+Marfan Syndrome
+Postpartum Care
+Mild Cognitive Impairment
+Myelodysplastic Syndromes
+Measles
+Understanding Medical Research
+Pregnancy and Medicines
+Men's Health
+Meniere's Disease
+Meningococcal Disease
+Teen Mental Health
+Mercury
+Mesothelioma
+Metabolic Disorders
+Methamphetamine
+MRSA
+Migraine
+Transient Ischemic Attack
+Miscarriage
+Mitochondrial Diseases
+Mitral Valve Prolapse
+Molds
+Moles
+Skin Infections
+Mpox
+Scleroderma
+Mosquito Bites
+Oral Cancer
+Mouth Disorders
+Tuberculosis
+Twins, Triplets, Multiple Births
+Multiple Myeloma
+Mumps
+Muscle Disorders
+Myasthenia Gravis
+Sleep Disorders
+Nasal Cancer
+Nose Injuries and Disorders
+Tornadoes
+Tsunamis
+Volcanoes
+Nausea and Vomiting
+Wilms Tumor
+Neurologic Diseases
+Neuroblastoma
+Neurofibromatosis
+Neuromuscular Disorders
+Peripheral Nerve Disorders
+Newborn Screening
+Smoking
+Noise
+Non-Drug Pain Management
+Norovirus Infections
+Nuclear Scans
+Pregnancy and Nutrition
+Nutrition for Older Adults
+Rehabilitation
+Surgery
+Opioids and Opioid Use Disorder (OUD)
+Opioid Use Disorder (OUD) Treatment
+Opioid Overdose
+Optic Nerve Disorders
+Organ Transplantation
+Paget's Disease of Bone
+Osteogenesis Imperfecta
+Vitamin D Deficiency
+Ovarian Cysts
+Ovarian Disorders
+Primary Ovarian Insufficiency
+Overactive Bladder
+Ozone
+Pain
+Palliative Care
+Pancreas Transplantation
+Pancreatic Diseases
+Panic Disorder
+Parkinson's Disease
+Parasitic Diseases
+Parenting
+Salivary Gland Cancer
+Salivary Gland Disorders
+Patient Safety
+Polycystic Ovary Syndrome
+Women's Health Checkup
+Pelvic Inflammatory Disease
+Pelvic Pain
+Pericardial Disorders
+Peritoneal Disorders
+Whooping Cough
+Water Pollution
+Sore Throat
+Phenylketonuria
+Pheochromocytoma
+Pinworms
+Pituitary Tumors
+Warts
+Pleural Disorders
+Premenstrual Syndrome
+Pneumococcal Infections
+Pneumocystis Infections
+Poison Ivy, Oak, and Sumac
+Poisoning
+Polymyalgia Rheumatica
+Porphyria
+Post-Traumatic Stress Disorder
+Prader-Willi Syndrome
+Premature Babies
+Pregnancy
+Pregnancy and Opioids
+Reproductive Hazards
+Stillbirth
+Preterm Labor
+Sexual Problems in Men
+Prenatal Care
+Ov�引导
+Rectal Disorders
+Progressive Supranuclear Palsy
+Prostate Cancer
+Prostate Cancer Screening
+Prostate Diseases
+Psoriasis
+Psoriatic Arthritis
+Stress
+Psychotic Disorders
+Puberty
+Pulmonary Fibrosis
+Quitting Smoking
+Radiation Exposure
+X-Rays
+Radon
+Sexual Assault
+Rare Diseases
+Raynaud Phenomenon
+Water Safety (Recreational)
+Restless Legs
+Retinal Detachment
+Vitamin A
+Rett Syndrome
+Reye Syndrome
+Soft Tissue Sarcoma
+Streptococcal Infections
+Rickets
+Rotator Cuff Injuries
+Rotavirus Infections
+Rural Health Concerns
+Seasonal Affective Disorder
+Safe Opioid Use
+Salmonella Infections
+Sarcoidosis
+Scabies
+Schizophrenia
+School Health
+Sciatica
+Scoliosis
+Seizures
+Testicular Cancer
+Shock
+Sexual Health
+Teen Sexual Health
+Sinusitis
+Sjogren's Syndrome
+Spinal Muscular Atrophy
+Smallpox
+Smoking and Youth
+Snoring
+Spinal Cord Diseases
+Spinal Cord Injuries
+Spinal Stenosis
+Spleen Diseases
+Sports Injuries
+Stuttering
+Staphylococcal Infections
+Statins
+Stroke Rehabilitation
+Suicide
+Syphilis
+Syringomyelia
+Tanning
+Tay-Sachs Disease
+Traumatic Brain Injury
+Teen Violence
+Telehealth
+Temporomandibular Disorders
+Tendinitis
+Tetanus, Diphtheria, and Pertussis Vaccines
+Thoracic Outlet Syndrome
+Thymus Cancer
+Thyroid Tests
+Trigeminal Neuralgia
+Tinnitus
+Toddler Development
+Toddler Health
+Toddler Nutrition
+Tonsillitis
+Tourette Syndrome
+Toxoplasmosis
+Tracheal Disorders
+Trichomoniasis
+Tuberous Sclerosis
+Turner Syndrome
+Uncommon Infant and Newborn Problems
+Ureteral Disorders
+Urethral Disorders
+Usher Syndrome
+Uterine Diseases
+Vaccine Safety
+Vaginal Cancer
+Vaginal Diseases
+Vegetarian Diet
+Veterans and Military Family Health
+Von Hippel-Lindau Disease
+Vitamin D
+Vitamin K
+Vitamins
+Vitiligo
+VLDL Cholesterol
+Vulvar Cancer
+Vulvar Disorders
+West Nile Virus
+Wildfires
+Women's Health
+Zika Virus
