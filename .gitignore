@@ -6,3 +6,7 @@
 *.fdb_latexmk
 *.synctex.gz
 texput.log
+*.pdf
+__pycache__/
+*.pyc
+.DS_Store
