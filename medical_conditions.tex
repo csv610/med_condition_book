@@ -1,18 +1,22 @@
 % Medical Conditions Reference Book - Expanded Edition
 % Compile with: pdflatex medical_conditions.tex
 
-\documentclass[12pt]{book}
+\documentclass[12pt,openany]{book}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage{tgpagella}
 \usepackage{geometry}
 \usepackage{graphicx}
 \usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{tocloft}
 \usepackage{hyperref}
 \usepackage{enumitem}
 
 \geometry{margin=1in}
+
+\setlength{\cftchapnumwidth}{3em}
 
 \hypersetup{
     colorlinks=true,
@@ -63,7 +67,7 @@ First Edition: 2026
 \thispagestyle{empty}
 \vspace*{\fill}
 \begin{center}
-    \textit{To clinicians researchers and students who seek to understand the vast landscape of human disease.}
+    \textit{To clinicians, researchers, and students who seek to understand the vast landscape of human disease.}
 \end{center}
 \vspace*{\fill}
 
@@ -72,12 +76,17 @@ First Edition: 2026
 \addcontentsline{toc}{chapter}{Preface}
 \markboth{Preface}{Preface}
 
-Modern medicine relies heavily on understanding medical conditions their symptoms causes diagnosis and treatment. This book aims to provide comprehensive reference information on common medical conditions drawn from authoritative sources including MedlinePlus.
+This book is a comprehensive reference guide to medical conditions, designed for healthcare professionals, students, and anyone seeking reliable medical information. It presents 313 medical conditions drawn from MedlinePlus, the U.S. National Library of Medicine's authoritative health information service, supplemented by peer-reviewed literature and standard medical textbooks.
 
-\textbf{Organization:} This book presents medical conditions in alphabetical order by name. Each condition includes sections on Description Symptoms Causes Diagnosis Treatment Prevention When To Seek Medical Attention Related Conditions and References.
+Each condition is organized into nine standardized sections: Description, Symptoms, Causes, Diagnosis, Treatment, Prevention, When To Seek Medical Attention, Related Conditions, and References. This consistent structure enables rapid comparison across conditions and efficient lookup of specific information.
 
-\vspace{1cm}
-\noindent \textit{Medical Reference Team}\\\textit{2026}
+Conditions are listed alphabetically by their most common medical name. Related and variant names are cross-referenced where applicable. The information reflects current medical knowledge and practice as of 2026.
+
+\noindent While every effort has been made to ensure accuracy, medicine evolves continuously. Readers should consult qualified healthcare providers for clinical decisions. This book is an educational reference, not a substitute for professional medical advice.
+
+\vspace{0.5cm}
+\noindent \textit{The Medical Reference Team}\\
+\textit{2026}
 
 % Table of Contents
 \setcounter{tocdepth}{1}
@@ -86,9 +95,6 @@ Modern medicine relies heavily on understanding medical conditions their symptom
 \mainmatter
 
 \part{Medical Conditions}
-
-% Introduction Chapter
-\include{chapters/chapter01_introduction}
 
 % Condition Chapters (alphabetically organized)
 
