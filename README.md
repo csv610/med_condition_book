@@ -1,6 +1,6 @@
 # Medical Conditions: A Comprehensive Reference
 
-A comprehensive medical reference book covering **300+ medical conditions**, written in LaTeX and compiled to a professionally typeset PDF. Intended for healthcare professionals, students, and anyone seeking reliable medical information.
+A comprehensive medical reference book covering **400+ medical conditions**, written in LaTeX and compiled to a professionally typeset PDF. Intended for healthcare professionals, students, and anyone seeking reliable medical information.
 
 ## Overview
 
@@ -22,7 +22,7 @@ This consistent structure enables rapid comparison across conditions and efficie
 
 ## Contents
 
-- **300+ conditions** spanning all major organ systems and medical specialties
+- **400+ conditions** spanning all major organ systems and medical specialties
 - **Organ Index appendix** – conditions grouped by the primary organ or body system they affect
 - Conditions include common disorders (diabetes, hypertension, asthma, cancer) and rare diseases (Gaucher disease, Friedreich ataxia, Chagas disease, and more)
 - Pediatric, adult, and geriatric conditions; infectious, genetic, autoimmune, oncologic, psychiatric, and trauma-related topics
