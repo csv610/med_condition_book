@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 from pathlib import Path
 
 CHAPTERS_DIR = Path(__file__).parent / "chapters"
-MASTER_FILE = Path(__file__).parent / "medical_conditions.tex"
+MASTER_FILE = Path(__file__).parent / "med_conditions.tex"
 
 # Template matching HumanDiseases style - detailed, evidence-based
 CHAPTER_TEMPLATE = r"""\chapter{%(title)s}
@@ -347,7 +347,7 @@ def generate_chapter(condition_name, sections):
 
 
 def update_master_file(new_conditions):
-    """Add new include statements to medical_conditions.tex in alphabetical order."""
+    """Add new include statements to med_conditions.tex in alphabetical order."""
     with open(MASTER_FILE, 'r') as f:
         content = f.read()
 

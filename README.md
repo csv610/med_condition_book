@@ -35,8 +35,8 @@ This consistent structure enables rapid comparison across conditions and efficie
 ## Building the PDF
 
 ```bash
-pdflatex medical_conditions.tex
-pdflatex medical_conditions.tex   # run twice for table of contents and cross-references
+pdflatex med_conditions.tex
+pdflatex med_conditions.tex   # run twice for table of contents and cross-references
 ```
 
 The output `medical_conditions.pdf` is a typeset, print-ready book with front matter, table of contents, and an appendix.
@@ -45,7 +45,7 @@ The output `medical_conditions.pdf` is a typeset, print-ready book with front ma
 
 ```
 .
-├── medical_conditions.tex      # Main LaTeX source file
+├── med_conditions.tex          # Main LaTeX source file
 ├── appendix_organ_index.tex    # Organ index appendix
 ├── chapters/                   # One .tex file per condition
 │   ├── condition_acne.tex
