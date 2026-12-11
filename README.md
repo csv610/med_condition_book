@@ -6,7 +6,7 @@ A comprehensive medical reference book covering **400+ medical conditions**, wri
 
 This book presents medical conditions drawn from [MedlinePlus](https://medlineplus.gov/), the U.S. National Library of Medicine's authoritative health information service, supplemented by peer-reviewed literature and standard medical textbooks.
 
-Each condition is organized into nine standardized sections:
+Condition chapters generally cover these nine topics. The description may appear as an opening overview or as a labeled section:
 
 1. **Description** – Overview of the condition and its clinical significance
 2. **Symptoms** – Common signs and presentations
@@ -30,7 +30,7 @@ This consistent structure enables rapid comparison across conditions and efficie
 ## Requirements
 
 - A LaTeX distribution with `pdflatex` (e.g. [TeX Live](https://tug.org/texlive/), [MiKTeX](https://miktex.org/), [MacTeX](https://tug.org/mactex/))
-- Standard packages: `geometry`, `graphicx`, `xcolor`, `microtype`, `tocloft`, `hyperref`, `enumitem`
+- Standard packages: `tgpagella`, `geometry`, `graphicx`, `xcolor`, `microtype`, `tocloft`, `hyperref`, `enumitem`
 
 ## Building the PDF
 
@@ -39,7 +39,7 @@ pdflatex med_conditions.tex
 pdflatex med_conditions.tex   # run twice for table of contents and cross-references
 ```
 
-The output `medical_conditions.pdf` is a typeset, print-ready book with front matter, table of contents, and an appendix.
+The output `med_conditions.pdf` is a typeset book with front matter, table of contents, and an appendix.
 
 ## Repository Structure
 
