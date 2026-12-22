@@ -18,6 +18,8 @@
 \sloppy
 
 \setlength{\cftchapnumwidth}{3em}
+\setlength{\cftbeforechapskip}{0pt}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftchapdotsep}}
 
 \hypersetup{
     colorlinks=true,
@@ -42,16 +44,12 @@
 % Title Page
 \begin{titlepage}
     \centering
-    \vspace*{2cm}
-    {\Huge \bfseries Medical Conditions}\\[0.5cm]
-    {\Large A Comprehensive Reference}\\[1.5cm]
-    {\large \textit{Medical Conditions Reference Guide}}\\[2cm]
+    \vspace*{3cm}
+    {\Huge\bfseries Medical Conditions}\\[0.5cm]
+    {\Large A Comprehensive Reference}\\[2cm]
     {\large Chaman Singh Verma}\\[0.5cm]
-    {\small MedTopics Publishing}\\[1cm]
-    {\today}\\[2cm]
-    {\small \textit{First Edition}}\\
+    {\today}\\
     \vfill
-    {\footnotesize This book is intended as a reference for healthcare professionals and students.}
 \end{titlepage}
 
 % Copyright Page
@@ -95,8 +93,6 @@ Conditions are listed alphabetically by their most common medical name. Related 
 \tableofcontents
 
 \mainmatter
-
-\part{Medical Conditions}
 
 % Condition Chapters (alphabetically organized)
 
