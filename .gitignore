@@ -6,6 +6,7 @@
 *.fdb_latexmk
 *.synctex.gz
 texput.log
+# Generated PDFs stay local and are not committed.
 *.pdf
 __pycache__/
 *.pyc
